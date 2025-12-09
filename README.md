@@ -1,9 +1,9 @@
 ## Hi there 👋
 
-<!--
-**JhoanaRP/JhoanaRP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+:computer: **Ingeniera de Sistemas en curso**
 
-Here are some ideas to get you started:
+![website](https://img.shields.io/website?url=www.linkedin.com%2Fin%2Fjhoanamrincon
+)
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
